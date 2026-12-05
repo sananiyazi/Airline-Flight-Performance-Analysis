@@ -87,4 +87,4 @@ This project is part of my Data Analytics portfolio and is currently being devel
 
 You can download the complete interactive Power BI dashboard using the link below:
 
-[Download PBIX File](https://drive.google.com/drive/folders/1rGhuFDf-QAebIiKj6ip-54cV31mQ9DoO?usp=sharing)
+[Download PBIX File]([https://drive.google.com/drive/folders/1rGhuFDf-QAebIiKj6ip-54cV31mQ9DoO?usp=sharing](https://drive.google.com/file/d/13kO1b-ag2TYpy0abGSodrywB0_iP2o1Y/view?usp=drive_link))
