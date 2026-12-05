@@ -51,12 +51,8 @@ The dashboard provides insights into flight operations and helps identify perfor
 ```text
 Airline-Flight-Performance-Analysis/
 │
-├── Dashboard/
-│   └── Airline_Flight_Analysis.pbix
-│
-├── Screenshots/
-│   └── Dashboard.png
-│
+├── Flight.pbix
+├── Dashboard.png
 └── README.md
 ```
 
